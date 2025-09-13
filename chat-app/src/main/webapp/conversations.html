@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UniConnect | Conversations</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header><strong>UniConnect Live Chat</strong></header>
+<div class="container">
+  <div class="card">
+    <h2>Live Conversation</h2>
+    <div id="chat-window" aria-live="polite"></div>
+    <div class="row" style="margin-top:.75rem;">
+      <input id="message" class="input" type="text" placeholder="Type a message and press Enter" />
+      <button id="send" class="btn">Send</button>
+    </div>
+    <p class="small">Only authenticated users can access this page. Messages are broadcast to all connected clients.</p>
+  </div>
+</div>
+<script src="js/chat.js"></script>
+</body>
+</html>

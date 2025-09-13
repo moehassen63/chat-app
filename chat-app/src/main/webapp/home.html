@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UniConnect | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header><strong>UniConnect Live Chat</strong></header>
+<div class="container">
+  <div class="card">
+    <h2 id="welcome">Welcome</h2>
+    <p class="small">Use the links below to navigate.</p>
+    <p><a class="btn secondary" id="toConversations" href="conversations">Conversations</a></p>
+  </div>
+</div>
+<script>
+  const params = new URLSearchParams(location.search);
+  const user = params.get('user');
+  if (user) {
+    document.getElementById('welcome').textContent = `Welcome, ${user}!`;
+    document.getElementById('toConversations').href = 'conversations';
+  }
+</script>
+</body>
+</html>
